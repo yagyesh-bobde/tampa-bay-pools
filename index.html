@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tampa Bay Pools — Custom Pool Builders in Tampa, FL Since 1968</title>
+<meta name="description" content="Family-owned Tampa pool builders since 1968. 500+ five-star reviews. Custom inground pools, remodels, and outdoor living. Free design consult — no pressure." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        colors: {
+          navy: {
+            950: '#0a1628',
+            900: '#0e1d36',
+            800: '#142745',
+            700: '#1c3461',
+            600: '#27457f',
+          },
+          gold: {
+            400: '#f3c969',
+            500: '#e6b450',
+            600: '#c89534',
+          },
+        },
+        boxShadow: {
+          'soft': '0 2px 8px rgba(10,22,40,0.06), 0 12px 32px -8px rgba(10,22,40,0.08)',
+          'card': '0 1px 0 rgba(10,22,40,0.04), 0 8px 24px -8px rgba(10,22,40,0.12)',
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; color: #0a1628; }
+  .hero-grad { background: linear-gradient(180deg, rgba(10,22,40,0.78) 0%, rgba(10,22,40,0.55) 45%, rgba(10,22,40,0.85) 100%); }
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  .btn-primary { transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease; }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 24px -8px rgba(230,180,80,0.55); }
+  .tile { transition: transform .25s ease, box-shadow .25s ease; }
+  .tile:hover { transform: translateY(-2px); box-shadow: 0 12px 32px -12px rgba(10,22,40,0.25); }
+  .tile img { transition: transform .5s ease; }
+  .tile:hover img { transform: scale(1.04); }
+  .gal { transition: transform .35s ease; }
+  .gal:hover { transform: translateY(-2px); }
+  .gal img { transition: transform .5s ease; }
+  .gal:hover img { transform: scale(1.05); }
+  .hairline { border-color: rgba(10,22,40,0.08); }
+  .ring-gold { box-shadow: inset 0 0 0 1px rgba(230,180,80,0.35); }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- Sticky Header -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b hairline">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="#top" class="flex items-center gap-2.5 min-w-0">
+      <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-navy-900 text-gold-400">
+        <!-- water-drop -->
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
+          <path d="M12 2.5s7 7.7 7 12.5a7 7 0 1 1-14 0c0-4.8 7-12.5 7-12.5Z"/>
+        </svg>
+      </span>
+      <span class="font-extrabold tracking-tight text-navy-950 text-[15px] sm:text-base md:text-lg leading-none">
+        Tampa Bay Pools
+      </span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-navy-900/80">
+      <a href="#services" class="hover:text-navy-950">Services</a>
+      <a href="#gallery" class="hover:text-navy-950">Gallery</a>
+      <a href="#process" class="hover:text-navy-950">Process</a>
+      <a href="#reviews" class="hover:text-navy-950">Reviews</a>
+      <a href="#about" class="hover:text-navy-950">About</a>
+    </nav>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a href="tel:+18136843639" class="hidden sm:flex items-center gap-2 text-navy-950 font-semibold text-sm md:text-[15px] hover:text-navy-700">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92Z"/></svg>
+        (813) 684-3639
+      </a>
+      <a href="#quote" class="btn-primary inline-flex items-center gap-1.5 rounded-md bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm px-3.5 py-2 md:px-4 md:py-2.5">
+        Get Quote
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="relative bg-navy-950">
+  <div class="absolute inset-0">
+    <img src="assets/hero.jpg" alt="Custom pool with stacked stone wall and sheer descent water features built by Tampa Bay Pools" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 hero-grad"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 md:pt-28 lg:pt-32 pb-20 md:pb-28 lg:pb-36">
+    <div class="max-w-3xl">
+      <div class="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/15 backdrop-blur px-3 py-1.5 text-xs sm:text-sm text-white/90 font-medium">
+        <span class="inline-flex items-center gap-1 text-gold-400">
+          <svg viewBox="0 0 20 20" class="h-3.5 w-3.5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-3.5 w-3.5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-3.5 w-3.5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-3.5 w-3.5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-3.5 w-3.5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+        </span>
+        <span><strong class="text-white">4.6</strong> · 505 Google reviews</span>
+      </div>
+
+      <h1 class="mt-5 text-white font-extrabold tracking-tight text-balance text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05]">
+        Tampa Bay's custom pool builders <span class="text-gold-400">since 1968.</span>
+      </h1>
+      <p class="mt-5 text-white/85 text-base sm:text-lg md:text-xl max-w-2xl text-pretty">
+        Family-owned. Three generations. Free design consult — no pressure, no hard sell, just a real plan for your backyard.
+      </p>
+
+      <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <a href="#quote" class="btn-primary inline-flex items-center justify-center gap-2 rounded-md bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-base md:text-[17px] px-5 py-3.5 md:px-6 md:py-4 shadow-lg">
+          Get my free quote
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+18136843639" class="inline-flex items-center justify-center gap-2 rounded-md bg-white/10 hover:bg-white/15 ring-1 ring-white/25 text-white font-semibold text-base md:text-[17px] px-5 py-3.5 md:px-6 md:py-4 backdrop-blur">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92Z"/></svg>
+          Call (813) 684-3639
+        </a>
+      </div>
+
+      <ul class="mt-8 sm:mt-10 flex flex-wrap gap-x-6 gap-y-3 text-white/80 text-sm">
+        <li class="inline-flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Florida State Licensed &amp; Insured</li>
+        <li class="inline-flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> 55+ years building Tampa Bay pools</li>
+        <li class="inline-flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> In-house design &amp; construction</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="bg-navy-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
+    <dl class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+      <div>
+        <dt class="text-xs uppercase tracking-wider text-gold-400/90 font-semibold">Since</dt>
+        <dd class="mt-1 text-2xl md:text-3xl font-extrabold tracking-tight">1968</dd>
+        <p class="text-white/65 text-xs md:text-sm mt-0.5">Family-owned · 3 generations</p>
+      </div>
+      <div>
+        <dt class="text-xs uppercase tracking-wider text-gold-400/90 font-semibold">Pools Built</dt>
+        <dd class="mt-1 text-2xl md:text-3xl font-extrabold tracking-tight">3,500+</dd>
+        <p class="text-white/65 text-xs md:text-sm mt-0.5">Across Tampa Bay</p>
+      </div>
+      <div>
+        <dt class="text-xs uppercase tracking-wider text-gold-400/90 font-semibold">Google</dt>
+        <dd class="mt-1 text-2xl md:text-3xl font-extrabold tracking-tight">4.6 ★</dd>
+        <p class="text-white/65 text-xs md:text-sm mt-0.5">505 verified reviews</p>
+      </div>
+      <div>
+        <dt class="text-xs uppercase tracking-wider text-gold-400/90 font-semibold">License</dt>
+        <dd class="mt-1 text-2xl md:text-3xl font-extrabold tracking-tight">FL Licensed</dd>
+        <p class="text-white/65 text-xs md:text-sm mt-0.5">State certified &amp; insured</p>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="bg-white py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="text-xs uppercase tracking-[0.18em] text-gold-600 font-semibold">What we build</p>
+      <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-navy-950 text-balance">
+        Pools built once, built right.
+      </h2>
+      <p class="mt-3 text-navy-900/70 text-base md:text-lg max-w-2xl">
+        From the first design sketch to the day you swim — every step handled by our own crew. No subbed-out shortcuts, no surprise change orders.
+      </p>
+    </div>
+
+    <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
+      <a href="#quote" class="tile group bg-white rounded-xl overflow-hidden shadow-card border hairline">
+        <div class="aspect-[4/3] overflow-hidden bg-navy-900">
+          <img src="assets/pool1.jpg" alt="Custom inground pool with sheer-descent water wall built by Tampa Bay Pools" class="h-full w-full object-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-navy-950">Custom Inground Pools</h3>
+          <p class="mt-1.5 text-navy-900/70 text-[15px]">Designed for your yard, your family, your lifestyle. Geometric, freeform, lap, vanishing edge — we build them all.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-gold-600 font-semibold text-sm">
+            Start a design
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="#quote" class="tile group bg-white rounded-xl overflow-hidden shadow-card border hairline">
+        <div class="aspect-[4/3] overflow-hidden bg-navy-900">
+          <img src="assets/pool2.jpg" alt="Tampa Bay Pools pool remodel with new tile, coping, and pebble finish" class="h-full w-full object-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-navy-950">Pool Remodeling</h3>
+          <p class="mt-1.5 text-navy-900/70 text-[15px]">Bring a tired pool back to life. New finishes, tile, coping, decking, equipment upgrades, and full reshapes.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-gold-600 font-semibold text-sm">
+            Get a remodel estimate
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="#quote" class="tile group bg-white rounded-xl overflow-hidden shadow-card border hairline">
+        <div class="aspect-[4/3] overflow-hidden bg-navy-900">
+          <img src="assets/pool4.jpg" alt="Beach-entry pool and outdoor living area built by Tampa Bay Pools" class="h-full w-full object-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-navy-950">Outdoor Living &amp; Spas</h3>
+          <p class="mt-1.5 text-navy-900/70 text-[15px]">Pavers, outdoor kitchens, fire features, pergolas, custom spas, and screen enclosures — designed as one space.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-gold-600 font-semibold text-sm">
+            Plan my backyard
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="bg-[#f5f6f8] py-16 md:py-24 border-y hairline">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+      <div class="max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.18em] text-gold-600 font-semibold">Recent builds</p>
+        <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-navy-950 text-balance">
+          A handful of recent Tampa Bay backyards.
+        </h2>
+      </div>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/hero-alt.jpg" alt="Geometric pool with circular spa and raised wall" class="h-full w-full object-cover" />
+      </figure>
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/pool3.jpg" alt="Custom pool with travertine deck" class="h-full w-full object-cover" />
+      </figure>
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/pool5.jpg" alt="Pool with raised wall and sheer descent feature" class="h-full w-full object-cover" />
+      </figure>
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/pool6.jpg" alt="Modern Tampa pool with spa and screen enclosure" class="h-full w-full object-cover" />
+      </figure>
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/pool7.jpg" alt="Custom water feature on stone wall" class="h-full w-full object-cover" />
+      </figure>
+      <figure class="gal rounded-xl overflow-hidden bg-navy-900 shadow-card aspect-[4/3]">
+        <img src="assets/pool8.jpg" alt="Pool with scuppers and water fountain" class="h-full w-full object-cover" />
+      </figure>
+    </div>
+
+    <div class="mt-10 flex items-center justify-center">
+      <a href="#quote" class="btn-primary inline-flex items-center gap-2 rounded-md bg-navy-950 hover:bg-navy-800 text-white font-semibold text-base px-6 py-3.5">
+        Get a free design consult
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process" class="bg-white py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="text-xs uppercase tracking-[0.18em] text-gold-600 font-semibold">How it works</p>
+      <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-navy-950 text-balance">
+        Four steps from sketch to swim.
+      </h2>
+      <p class="mt-3 text-navy-900/70 text-base md:text-lg max-w-2xl">
+        Straightforward. No high-pressure sales calls, no surprise change orders. Most homeowners go from first call to swimming in 10–14 weeks.
+      </p>
+    </div>
+
+    <ol class="mt-10 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+      <li class="relative rounded-xl border hairline bg-white p-6 shadow-soft">
+        <div class="absolute -top-3 left-6 text-xs font-bold tracking-wider text-navy-950 bg-gold-400 rounded-full px-2.5 py-1">STEP 01</div>
+        <div class="mt-3 h-10 w-10 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-navy-950">Consult</h3>
+        <p class="mt-1.5 text-sm text-navy-900/70">We meet at your home, walk the yard, talk budget, timeline, and what you actually want to use it for.</p>
+      </li>
+      <li class="relative rounded-xl border hairline bg-white p-6 shadow-soft">
+        <div class="absolute -top-3 left-6 text-xs font-bold tracking-wider text-navy-950 bg-gold-400 rounded-full px-2.5 py-1">STEP 02</div>
+        <div class="mt-3 h-10 w-10 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-navy-950">Design</h3>
+        <p class="mt-1.5 text-sm text-navy-900/70">Full 3D rendering with materials, lighting, water features and decking — see it before we dig.</p>
+      </li>
+      <li class="relative rounded-xl border hairline bg-white p-6 shadow-soft">
+        <div class="absolute -top-3 left-6 text-xs font-bold tracking-wider text-navy-950 bg-gold-400 rounded-full px-2.5 py-1">STEP 03</div>
+        <div class="mt-3 h-10 w-10 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-7 7L4 21l7-7a4 4 0 0 0 5.4-5.4"/><path d="M18 6l4-4"/></svg>
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-navy-950">Build</h3>
+        <p class="mt-1.5 text-sm text-navy-900/70">In-house crews, no subbing out the hard parts. Daily progress updates and a single point of contact.</p>
+      </li>
+      <li class="relative rounded-xl border hairline bg-white p-6 shadow-soft">
+        <div class="absolute -top-3 left-6 text-xs font-bold tracking-wider text-navy-950 bg-gold-400 rounded-full px-2.5 py-1">STEP 04</div>
+        <div class="mt-3 h-10 w-10 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg>
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-navy-950">Enjoy</h3>
+        <p class="mt-1.5 text-sm text-navy-900/70">Walk-through, equipment training, and a real warranty. We're here for years two through twenty too.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="bg-navy-950 text-white py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+      <div class="max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.18em] text-gold-400 font-semibold">What homeowners say</p>
+        <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white text-balance">
+          505 reviews. 4.6 stars. Same family since 1968.
+        </h2>
+      </div>
+      <div class="inline-flex items-center gap-3 rounded-lg bg-white/5 ring-1 ring-white/10 px-4 py-3">
+        <div class="flex items-center text-gold-400">
+          <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+        </div>
+        <div class="text-sm leading-tight">
+          <div class="font-semibold">4.6 on Google</div>
+          <div class="text-white/65">505 verified reviews</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
+      <figure class="rounded-xl bg-white/[0.04] ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-1 text-gold-400">
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+        </div>
+        <blockquote class="mt-3 text-white/85 text-[15px] leading-relaxed">
+          "We interviewed five builders. Tampa Bay Pools was the only crew that actually walked our yard and gave us a plan. The pool is exactly what they drew."
+        </blockquote>
+        <figcaption class="mt-4 text-sm text-white/65">Homeowner · South Tampa</figcaption>
+      </figure>
+
+      <figure class="rounded-xl bg-white/[0.04] ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-1 text-gold-400">
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+        </div>
+        <blockquote class="mt-3 text-white/85 text-[15px] leading-relaxed">
+          "Remodel finished two days ahead of schedule. New pebble finish, new tile, new equipment — the pool genuinely looks brand new. Crew was clean and on time every day."
+        </blockquote>
+        <figcaption class="mt-4 text-sm text-white/65">Homeowner · Brandon</figcaption>
+      </figure>
+
+      <figure class="rounded-xl bg-white/[0.04] ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-1 text-gold-400">
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.77L10 14.7l-5.18 2.74.99-5.77L1.62 7.59l5.79-.84L10 1.5z"/></svg>
+        </div>
+        <blockquote class="mt-3 text-white/85 text-[15px] leading-relaxed">
+          "Family-owned really shows. We talked to the same project manager start to finish. Three years in and the pool still looks like the day we filled it."
+        </blockquote>
+        <figcaption class="mt-4 text-sm text-white/65">Homeowner · Wesley Chapel</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- About / Why us -->
+<section id="about" class="bg-white py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+    <div class="rounded-xl overflow-hidden shadow-card bg-navy-900 aspect-[4/3] order-2 lg:order-1">
+      <img src="assets/pool2.jpg" alt="Tampa Bay Pools custom build showing tile work and water feature" class="h-full w-full object-cover" />
+    </div>
+    <div class="order-1 lg:order-2">
+      <p class="text-xs uppercase tracking-[0.18em] text-gold-600 font-semibold">Three generations · One family</p>
+      <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-navy-950 text-balance">
+        Tampa Bay's longest-running pool builder.
+      </h2>
+      <p class="mt-4 text-navy-900/75 text-base md:text-lg text-pretty">
+        We've been building pools in Tampa since 1968 — through every kind of yard, every kind of homeowner, every kind of weather Florida throws at a pool. Same family. Same standards. Same crew, year after year.
+      </p>
+      <ul class="mt-6 space-y-3 text-navy-900/85">
+        <li class="flex gap-3"><span class="mt-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-gold-500 text-navy-950"><svg viewBox="0 0 20 20" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 8 15 16 6"/></svg></span><span><strong class="text-navy-950">Florida State Licensed &amp; Insured.</strong> Permitting, inspections, and warranty work handled in-house.</span></li>
+        <li class="flex gap-3"><span class="mt-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-gold-500 text-navy-950"><svg viewBox="0 0 20 20" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 8 15 16 6"/></svg></span><span><strong class="text-navy-950">In-house crews.</strong> Design, excavation, plumbing, tile and finish — all under one roof, not subbed out.</span></li>
+        <li class="flex gap-3"><span class="mt-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-gold-500 text-navy-950"><svg viewBox="0 0 20 20" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 8 15 16 6"/></svg></span><span><strong class="text-navy-950">Real warranty, real follow-through.</strong> Service after the build — not just on it.</span></li>
+        <li class="flex gap-3"><span class="mt-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-gold-500 text-navy-950"><svg viewBox="0 0 20 20" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 8 15 16 6"/></svg></span><span><strong class="text-navy-950">Transparent pricing.</strong> Fixed bids, written change orders, no end-of-build surprises.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Quote / Contact form -->
+<section id="quote" class="bg-navy-900 py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-12">
+    <div class="lg:col-span-2 text-white">
+      <p class="text-xs uppercase tracking-[0.18em] text-gold-400 font-semibold">Get started</p>
+      <h2 class="mt-2 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-balance">
+        Free design consult. No pressure.
+      </h2>
+      <p class="mt-4 text-white/80 text-base md:text-lg text-pretty">
+        Tell us a little about your yard and what you're picturing. We'll set up a time to come walk it and give you a real plan and price — usually within a week.
+      </p>
+      <div class="mt-8 space-y-4">
+        <a href="tel:+18136843639" class="flex items-center gap-3 rounded-lg bg-white/5 ring-1 ring-white/10 px-4 py-3.5 hover:bg-white/10 transition">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-gold-500 text-navy-950">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92Z"/></svg>
+          </span>
+          <div>
+            <div class="text-xs text-white/60 uppercase tracking-wider">Call us</div>
+            <div class="text-lg font-semibold text-white">(813) 684-3639</div>
+          </div>
+        </a>
+        <div class="flex items-center gap-3 rounded-lg bg-white/5 ring-1 ring-white/10 px-4 py-3.5">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-gold-500 text-navy-950">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <div class="text-xs text-white/60 uppercase tracking-wider">Service area</div>
+            <div class="text-lg font-semibold text-white">Tampa, Brandon, Wesley Chapel &amp; all of Tampa Bay</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 rounded-lg bg-white/5 ring-1 ring-white/10 px-4 py-3.5">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-gold-500 text-navy-950">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <div>
+            <div class="text-xs text-white/60 uppercase tracking-wider">Hours</div>
+            <div class="text-lg font-semibold text-white">Mon–Fri 8a–5p · Sat by appt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form id="quote-form" class="lg:col-span-3 bg-white rounded-2xl p-6 md:p-8 shadow-soft" onsubmit="event.preventDefault(); document.getElementById('quote-form').classList.add('hidden'); document.getElementById('quote-success').classList.remove('hidden');">
+      <div id="quote-fields" class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
+        <div class="md:col-span-1">
+          <label for="name" class="block text-sm font-semibold text-navy-950">Your name</label>
+          <input id="name" name="name" type="text" required class="mt-1.5 w-full rounded-md border hairline px-3.5 py-2.5 text-navy-950 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500" placeholder="Jane Smith" />
+        </div>
+        <div class="md:col-span-1">
+          <label for="phone" class="block text-sm font-semibold text-navy-950">Phone</label>
+          <input id="phone" name="phone" type="tel" required class="mt-1.5 w-full rounded-md border hairline px-3.5 py-2.5 text-navy-950 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500" placeholder="(813) 555-0123" />
+        </div>
+        <div class="md:col-span-2">
+          <label for="email" class="block text-sm font-semibold text-navy-950">Email</label>
+          <input id="email" name="email" type="email" class="mt-1.5 w-full rounded-md border hairline px-3.5 py-2.5 text-navy-950 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500" placeholder="you@example.com" />
+        </div>
+        <div class="md:col-span-2">
+          <label for="project" class="block text-sm font-semibold text-navy-950">Project type</label>
+          <select id="project" name="project" class="mt-1.5 w-full rounded-md border hairline px-3.5 py-2.5 text-navy-950 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500 bg-white">
+            <option>New custom pool</option>
+            <option>Pool remodel / resurface</option>
+            <option>Outdoor living / spa</option>
+            <option>Screen enclosure</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="md:col-span-2">
+          <label for="message" class="block text-sm font-semibold text-navy-950">Tell us about your yard</label>
+          <textarea id="message" name="message" rows="4" class="mt-1.5 w-full rounded-md border hairline px-3.5 py-2.5 text-navy-950 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500" placeholder="Backyard size, what you're picturing, timing..."></textarea>
+        </div>
+        <div class="md:col-span-2 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between pt-1">
+          <p class="text-xs text-navy-900/60">We'll never share your info. Reply within 1 business day.</p>
+          <button type="submit" class="btn-primary inline-flex items-center justify-center gap-2 rounded-md bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-base px-5 py-3 shadow-lg">
+            Request my free quote
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </form>
+    <div id="quote-success" class="hidden lg:col-span-3 bg-white rounded-2xl p-8 md:p-10 shadow-soft text-center">
+      <div class="mx-auto h-12 w-12 rounded-full bg-gold-500 flex items-center justify-center text-navy-950">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 13 10 19 20 6"/></svg>
+      </div>
+      <h3 class="mt-4 text-2xl font-extrabold text-navy-950">Thanks — we got it.</h3>
+      <p class="mt-2 text-navy-900/70 max-w-md mx-auto">A real person from Tampa Bay Pools will be in touch within one business day to set up your free design consult.</p>
+      <a href="tel:+18136843639" class="mt-5 inline-flex items-center gap-2 text-gold-600 font-semibold">
+        Or call us now · (813) 684-3639
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-navy-950 text-white/80">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-14 grid grid-cols-1 md:grid-cols-4 gap-8">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-white/10 text-gold-400">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M12 2.5s7 7.7 7 12.5a7 7 0 1 1-14 0c0-4.8 7-12.5 7-12.5Z"/></svg>
+        </span>
+        <span class="font-extrabold tracking-tight text-white text-lg">Tampa Bay Pools</span>
+      </div>
+      <p class="mt-4 text-sm text-white/65 max-w-sm">Family-owned custom pool builders serving Tampa Bay since 1968. Florida State Licensed &amp; Insured.</p>
+    </div>
+    <div>
+      <h4 class="text-sm font-semibold text-white tracking-wider uppercase">Contact</h4>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li><a href="tel:+18136843639" class="hover:text-white">(813) 684-3639</a></li>
+        <li>Tampa, FL</li>
+        <li>Mon–Fri 8a–5p</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-sm font-semibold text-white tracking-wider uppercase">Explore</h4>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li><a href="#services" class="hover:text-white">Services</a></li>
+        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+        <li><a href="#process" class="hover:text-white">Process</a></li>
+        <li><a href="#reviews" class="hover:text-white">Reviews</a></li>
+        <li><a href="#quote" class="hover:text-white">Free quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs text-white/50 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+      <p>© <span id="yr"></span> Tampa Bay Pools · Family-owned since 1968</p>
+      <p>Florida State Licensed &amp; Insured</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
